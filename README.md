@@ -1,6 +1,6 @@
 # Cache
 
-Simple cache implementation for Udemy course [GOLANG NINJA - Разработка Веб-Приложений на Go](https://semrush.udemy.com/course/golang-ninja/)
+Simple cache implementation for Udemy course [GOLANG NINJA - Разработка Веб-Приложений на Go](https://www.udemy.com/course/golang-ninja/)
 
 ## Installation
 
